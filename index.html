@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Digital Approval System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Digital Approval System</h1>
+
+<div class="container">
+
+  <!-- STUDENT FORM -->
+  <div class="card">
+    <h2>Student Request Form</h2>
+
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="regno" placeholder="Register Number">
+
+    <select id="type">
+      <option value="">Select Request Type</option>
+      <option value="Duty Leave">Duty Leave</option>
+      <option value="Gate Pass">Gate Pass</option>
+    </select>
+
+    <textarea id="reason" placeholder="Reason"></textarea>
+
+    <button onclick="submitRequest()">Submit Request</button>
+  </div>
+
+  <!-- TEACHER VIEW -->
+  <div class="card">
+    <h2>Teacher Approval Panel</h2>
+    <div id="requests"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
